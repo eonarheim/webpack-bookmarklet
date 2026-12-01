@@ -25,7 +25,7 @@ var removeVids = function () {
             console.log('No vids');
             clearInterval(interval);
         }
-    }, 500);
+    }, 1500);
 }; 
 removeVids();
 
