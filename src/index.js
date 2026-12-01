@@ -3,7 +3,7 @@ var removeVids = function () {
     var watchedPercent = parseInt(prompt('Percent to consider watched', 100));
     var vids = Array.from(document.querySelectorAll('ytd-playlist-video-renderer'));
     var vidsThatMatch = vids.filter(v => {
-        return v.querySelectorAll('#progress').length && parseInt(v.querySelector('#progress').style.width) >= watchedPercent;
+        return v.querySelectorAll('.ytwThumbnailOverlayResumePlaybackRendererThumbnailOverlayResumePlaybackProgress').length && parseInt(v.querySelector('.ytwThumbnailOverlayResumePlaybackRendererThumbnailOverlayResumePlaybackProgress').style.width) >= watchedPercent;
     });
     if (vidsThatMatch.length < n) { n = vidsThatMatch.length }; 
     var i = 0; 
